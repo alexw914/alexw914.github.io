@@ -1286,7 +1286,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #0696ff;
+    background: #4e69ba;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -2825,7 +2825,12 @@ body {
 .blog-home-grid {
   display: grid;
   gap: 0.85rem;
-  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+@media (max-width: 600px) {
+  .blog-home-grid {
+    grid-template-columns: 1fr;
+  }
 }
 .blog-home-grid article {
   background: var(--card-surface);
@@ -3042,4 +3047,10 @@ ul.category-posts {
   height: auto;
   margin: 0;
   max-width: 100%;
+}
+.blog-home-contributions {
+  text-align: center;
+}
+.blog-home-contributions img {
+  margin-inline: auto;
 }
