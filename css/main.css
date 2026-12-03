@@ -1286,7 +1286,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #c33ba6;
+    background: #c8c71b;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -2781,6 +2781,7 @@ body {
   margin: 0 0 1rem;
 }
 .blog-home {
+  font-family: var(--card-font);
   font-size: 1rem;
   line-height: 1.75;
 }
