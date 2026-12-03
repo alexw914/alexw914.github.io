@@ -1286,7 +1286,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #ffff79;
+    background: #c33ba6;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -2827,7 +2827,7 @@ body {
   border-radius: 0.6rem;
   padding: 1rem 1.15rem;
 }
-.blog-home-grid h3 {
+.blog-home-grid h4 {
   font-size: 1.125rem;
   margin: 0 0 0.4rem;
   overflow-wrap: anywhere;
