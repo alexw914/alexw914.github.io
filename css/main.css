@@ -1286,7 +1286,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #ffffd4;
+    background: #8aff58;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -2775,11 +2775,6 @@ body {
 .site-overview-wrap {
   font-family: var(--card-font);
 }
-.blog-home h1 {
-  border: 0;
-  font: 400 clamp(2.35rem, 5vw, 4.25rem)/1.15 var(--card-font);
-  margin: 0 0 1rem;
-}
 .blog-home {
   font-family: var(--card-font);
   font-size: 1rem;
@@ -2793,9 +2788,13 @@ body {
   border-top: 1px solid var(--blog-rule);
   margin-top: 2rem;
 }
-.blog-home section h2 {
+.blog-home h2 {
   border: 0;
   margin: 1.25rem 0 0.75rem;
+}
+.blog-home .blog-home-greeting {
+  font-size: 1.35rem;
+  margin: 0 0 0.75rem;
 }
 ul.blog-home-summary {
   font-size: 1.125rem;
@@ -2828,7 +2827,7 @@ ul.blog-home-summary {
   gap: 0.6rem;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   margin: 1rem auto;
-  max-width: 42rem;
+  max-width: 46rem;
 }
 @media (max-width: 600px) {
   .blog-home-grid {
@@ -2840,7 +2839,7 @@ ul.blog-home-summary {
   border: 1px solid var(--blog-rule);
   border-radius: 0.6rem;
   line-height: 1.4;
-  padding: 0.6rem 0.75rem;
+  padding: 0.75rem 0.9rem;
 }
 .blog-home-grid h3 {
   font-size: 1rem;
