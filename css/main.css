@@ -1286,7 +1286,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #fa38ff;
+    background: #25b11c;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -2780,31 +2780,29 @@ body {
   font-size: 1rem;
   line-height: 1.75;
 }
-.blog-home h2,
+.blog-home h1,
 .blog-home h3 {
   font-family: inherit;
 }
 .blog-home section {
   border-top: 1px solid var(--blog-rule);
   margin-top: 2rem;
+  padding-top: 1.25rem;
 }
-.blog-home h2 {
+.blog-home-intro {
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+}
+.blog-home-intro h1 {
   border: 0;
-  margin: 1.25rem 0 0.75rem;
-}
-.blog-home #introduction {
-  border-bottom: 1px solid var(--blog-rule);
-  padding-bottom: 0.75rem;
-}
-.blog-home nav {
-  justify-content: flex-end;
-}
-.blog-home .blog-home-greeting {
   font-size: 1.35rem;
-  margin: 0 0 0.75rem;
+  margin: 0;
+}
+.blog-home-intro .blog-home-button {
+  margin-inline-start: auto;
 }
 ul.blog-home-summary {
-  font-size: 1.125rem;
+  font-size: 1.25rem;
   list-style: none;
   margin: 0 0 1rem;
   padding: 0;
