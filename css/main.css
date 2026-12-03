@@ -1286,7 +1286,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #59e4ff;
+    background: #ffff79;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3023,4 +3023,17 @@ ul.category-posts {
   .category-cards > li:nth-child(n) {
     margin-top: 0;
   }
+}
+.blog-home-stats {
+  align-items: flex-start;
+}
+.blog-home-stats a {
+  border: 0;
+  max-width: 100%;
+}
+.blog-home-stats img {
+  display: block;
+  height: auto;
+  margin: 0;
+  max-width: 100%;
 }
