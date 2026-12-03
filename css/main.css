@@ -1286,7 +1286,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #f4f;
+    background: #ffffd4;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -2827,7 +2827,7 @@ ul.blog-home-summary {
   display: grid;
   gap: 0.6rem;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  margin: 1rem 0;
+  margin: 1rem auto;
   max-width: 42rem;
 }
 @media (max-width: 600px) {
@@ -3041,6 +3041,7 @@ ul.category-posts {
 }
 .blog-home-stats {
   align-items: flex-start;
+  justify-content: center;
 }
 .blog-home-stats a {
   border: 0;
