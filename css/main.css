@@ -1286,7 +1286,7 @@ pre code {
     transition: all 0.2s ease-in-out;
   }
   .links-of-author a::before {
-    background: #f1ffa4;
+    background: #0d63b1;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
